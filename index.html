@@ -82,6 +82,8 @@
     -webkit-touch-callout: default !important;
   }
 
+  /* Sin gesto de recarga del navegador; desplazamiento normal conservado. */
+  html, body, .tab { overscroll-behavior-y: none; }
 </style>
 </head>
 <body>
@@ -525,6 +527,8 @@
     -webkit-touch-callout: default !important;
   }
 
+  /* Sin gesto de recarga del navegador; desplazamiento normal conservado. */
+  html, body, .tab { overscroll-behavior-y: none; }
 </style>
 </head>
 <body>
@@ -1675,6 +1679,8 @@
     -webkit-touch-callout: default !important;
   }
 
+  /* Sin gesto de recarga del navegador; desplazamiento normal conservado. */
+  html, body, .tab { overscroll-behavior-y: none; }
 </style>
 </head>
 <body>
@@ -3924,6 +3930,8 @@ paginas.wa = function(){ return `<!DOCTYPE html>
     -webkit-touch-callout: default !important;
   }
 
+  /* Sin gesto de recarga del navegador; desplazamiento normal conservado. */
+  html, body, .tab { overscroll-behavior-y: none; }
 </style>
 </head>
 <body>
@@ -4338,6 +4346,8 @@ body.dark{
     -webkit-touch-callout: default !important;
   }
 
+  /* Sin gesto de recarga del navegador; desplazamiento normal conservado. */
+  html, body, .tab { overscroll-behavior-y: none; }
 </style>
 </head>
 <body>
@@ -4757,6 +4767,8 @@ select{width:100%;min-height:44px;padding:10px 12px;border:1px solid rgba(0,0,0,
 .section-header{background:var(--color-primary);color:#fff;padding:8px 10px;border-radius:10px;font-size:12px;font-weight:800;text-align:center;text-transform:uppercase;letter-spacing:.3px;margin-bottom:8px}
 .stat-row{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid rgba(0,0,0,.08)}body.dark .stat-row{border-color:#333}.stat-row:last-child{border-bottom:0}.ball{min-width:36px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,.1);box-shadow:0 2px 6px rgba(0,0,0,.12);font-size:15px;font-weight:800;color:#333;flex-shrink:0}body.dark .ball{background:#2a2a2a;color:#fff;border-color:#444}.stat-info{flex:1;min-width:0}.stat-top{display:flex;justify-content:space-between;align-items:baseline;gap:5px;flex-wrap:wrap;font-size:13px}.stat-top strong{font-size:13px}.delay{font-size:11px;color:var(--color-muted)}.track{height:7px;background:rgba(0,0,0,.09);border-radius:999px;margin-top:6px;overflow:hidden}body.dark .track{background:#333}.fill{height:100%;background:var(--color-primary);border-radius:999px}.btn-big{width:100%;padding:12px 8px;border:0;border-radius:12px;background:#000;color:#fff;font-size:14px;font-weight:800;cursor:pointer;margin-top:10px;min-height:44px}.secondary{background:#e0e0e0;color:#111}body.dark .secondary{background:#333;color:#fff}.combo{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:10px}.oculta{display:none!important}.note{margin-top:10px}.summary{font-size:12px;color:var(--color-muted);text-align:center;line-height:1.4;margin:8px 0}.filter:focus,.btn-big:focus{outline:none}
 @media(max-width:340px){.card{padding:11px}.stat-top strong{font-size:12px}.delay{font-size:10px}.filter{font-size:11px}.ball{width:32px;height:32px;min-width:32px}}
+  /* Sin gesto de recarga del navegador; desplazamiento normal conservado. */
+  html, body, .tab { overscroll-behavior-y: none; }
 </style></head>
 <body><div class="app"><header class="app-header"><div class="app-header-inner"><div class="app-header-title">Quini 6</div><div class="app-header-sub">Estadísticas</div></div><button class="btn-tema" id="btn-tema" aria-label="Cambiar tema">🌙</button></header>
 <main class="app-content"><section class="card"><h2>Estadísticas</h2><p class="muted">Frecuencia y atraso de los números sorteados.</p>
@@ -4987,7 +4999,7 @@ btns.wa.addEventListener("click", ()=>setActive("wa"));
   }
   if(/^https?:$/.test(location.protocol)){
     setTimeout(comprobarActualizacionQuini,1200);
-    setInterval(comprobarActualizacionQuini,120000);
+    setInterval(comprobarActualizacionQuini,60000);
     document.addEventListener("visibilitychange",()=>{if(!document.hidden)comprobarActualizacionQuini();});
     window.addEventListener("focus",comprobarActualizacionQuini);
     window.addEventListener("online",comprobarActualizacionQuini);
